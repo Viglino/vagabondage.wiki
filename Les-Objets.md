@@ -25,7 +25,7 @@
 🧥 doudounne : compense le malus météo froide        
 🧣 écharpe : compense le malus météo froide    
 ☂️ parapluie : compense le malus météo pluie
-🧢 casquette : évite d'être reconnu   
+🧢 casquette : évite d'être reconnu    
 🦺 veste de survie permet de couper à travers champ / traverser une autoroute    
 💤 lieu de repos : +1pt
    
