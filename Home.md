@@ -1,6 +1,6 @@
 # 🎲 Vagabondage
 
-## Vous êtes ici !
+## 🗺️ Vous êtes ici !
 
 Choisissez une région où voyager.
 Choisissez une durée de jeu (km à parcourir) entre 10 et 30km
