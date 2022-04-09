@@ -23,7 +23,7 @@
 🧣
 ☂️
 🧢    
-🦺 veste de survie permet de couper à travers champ    
+🦺 veste de survie permet de couper à travers champ / traverser une autoroute    
 💤 un lieu pour se reposer : +1pt
    
 ⚕️ kit de survie / médicament : +1pt
