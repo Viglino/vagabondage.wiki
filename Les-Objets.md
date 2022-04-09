@@ -16,6 +16,9 @@
 🥚🐔 poulailler, trouve un oeuf : +1pt    
 🥛
 
+🍎🍈🍐🍑🍅 cueillette dans un verger +1pt (suivant la saison)  
+🍇 cueillette dans une vigne +1pt (suivant la saison)
+
 🐕 rencontre avec un chien (fuir en courant) : -1pt
 
 ## Équipement 
@@ -27,6 +30,7 @@
 ☂️ parapluie : compense le malus météo pluie  
 🧢 casquette : évite d'être reconnu    
 🦺 veste de survie permet de couper à travers champ / traverser une autoroute    
+Briquet pour faire du feu
 💤 lieu de repos : +1pt
    
 ⚕️ kit de survie / médicament : +1pt
