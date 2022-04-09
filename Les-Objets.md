@@ -22,12 +22,13 @@
 🧥 doudounne : compensé la mmétéo ...    
 🧣
 ☂️
-🧢
-🦺
+🧢    
+🦺 veste de survie permet de couper à travers champ    
 💤 un lieu pour se reposer : +1pt
    
 ⚕️ kit de survie / médicament : +1pt
 
 # rencontres
 🚰 un point d'eau (source, robinet) +1pt    
-🌕 un paysan vous parle de la pleine lune : vous pouvez voyager 2 heures de nuit.
+🌕 un paysan vous parle de la pleine lune : vous pouvez voyager 2 heures de nuit.    
+🚣 un paysan vous pare d'une barque : permet de couper à travers champs en traversant une rivière 
