@@ -19,7 +19,7 @@
 
 🥾 chaussures de marche : -1pt/3km
    
-🧥 doudounne : compensé la mmétéo ...    
+🧥 doudounne : compense le malus météo ...    
 🧣
 ☂️
 🧢    
