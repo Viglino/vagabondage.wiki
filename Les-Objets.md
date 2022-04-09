@@ -6,29 +6,33 @@
 🔧 outil permet de forcer une serrure
 
 ## nourriture et boissons
+
 🧃
 🍪
 🍎
 🍞
 🧀
-🥪
+🥪 +1pt    
 🥚🐔 poulailler, trouve un oeuf : +1pt    
 🥛
 
-🐕 rencontré avec un chien (fuir en courant) : -1pt
+🐕 rencontre avec un chien (fuir en courant) : -1pt
+
+## Équipement 
 
 🥾 chaussures de marche : -1pt/3km
    
-🧥 doudounne : compense le malus météo ...    
-🧣
-☂️
-🧢    
+🧥 doudounne : compense le malus météo froide        
+🧣 écharpe : compense le malus météo froide    
+☂️ parapluie : compense le malus météo pluie
+🧢 casquette : évite d'être reconnu   
 🦺 veste de survie permet de couper à travers champ / traverser une autoroute    
-💤 un lieu pour se reposer : +1pt
+💤 lieu de repos : +1pt
    
 ⚕️ kit de survie / médicament : +1pt
 
 ## rencontres
+
 🚰 un point d'eau (source, robinet) +1pt    
 🌕 un paysan vous parle de la pleine lune : vous pouvez voyager 2 heures de nuit.    
 🚣 un paysan vous pare d'une barque : permet de couper à travers champs en traversant une rivière 
