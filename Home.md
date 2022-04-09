@@ -1,21 +1,42 @@
 # 🎲 Vagabondage
 
+Vagabondage est un jeu de rôle en solitaire que se joue en ligne sur les cartes et photographies aériennes de l'IGN.
+Entre survie et rencontres, vous incarnez un personnage en fuite dans la campagne française.
+
+Votre seul chance de vous en sortir : savoir lire une carte !
+
 ## 🗺️ Vous êtes ici !
 
-Choisissez une région où voyager.
-Choisissez une durée de jeu (km à parcourir) entre 10 et 30km
+Tu incarnes un personnage en fuite perdu dans la campagne française et qui doit rejoindre un point de rencontre sans se faire prendre en empruntant les petites routes et les chemins pour y arriver.
 
-C’est par où ?
-Aide-toi de la carte pour voir par où passer, évite les grandes routes et les agglomérations, préfère les petits chemins et els sentiers pour rester plus discret.
+Choisissez une région où voyager.
+Choisissez une durée de jeu (km à parcourir) entre 10 et 30 km.
+
+L'histoire commence avec un capital de survie de 6 points. Au fur et à mesure de tes pérégrinations tu pourras perdre ou gagner des points de survie pour terminer ta mission.
+
+## 🧭 C’est par où ?
+
+A tout moment tu peux accéder à la carte pour voir par où passer. Evite les grandes routes et les agglomérations, préfère les petits chemins et les sentiers pour rester plus discret.
+
+Tu perdras 1 ou 2 points de survie tous les 2 kilomètres, en fonction des dénivelées et des conditions météorologiques.
+En chemin tu feras des rencontres ou découvertes qui t'aideront (ou pas) dans ta quête... 
+Tu pourras trouver de l'eau ou de la nourriture pour gagner des points de survie à moins qu'on t'aide en t'indiquant un raccourcis. 
+Mais fait attention à ne pas te faire prendre.
 
 ## 👣 Déplacements
 
+Clique sur ta position sur la photo aérienne et déplace la souris jusqu'à l'endroit où tu veux te rendre, le trajet s'affiche sur le terrain.
+Relâche le bouton pour tu déplacer jusqu'à cet endroit.
 
+Tu peux aussi couper à travers champ à condition de ne pas traverser un cours d'eau ou un ravin trop pentu, sauf si on t'a indiqué un raccourcis lors d'une rencontre.
 
-## 👋 Rencontre
+## 👋 Rencontres
+
+Lorsque tu t'approche d’un habitat ou d’une route, tu fais une rencontre (ou une découverte).
+
 - on te donne de l’eau, +1️pt ❤️ de survie
 - on te donne de la nourriture, +1pt de survie
 - on te donne un objet utile pour la suite
 - on te donne une information, un conseil sur le chemin à suivre, tu peux l'utiliser pour "couper à travers champ"
 - on te propose un endroit pour te reposer, +1pt ❤️ de survie
-- tu croises de près l’autorité, la police, -1pt 🖤 de survie
+- tu croises de près l’autorité, la police ou ceux qui ter recherche, -1pt 🖤 de survie
