@@ -1,5 +1,17 @@
 # 🎲 Vagabondage
 
+## Vous êtes ici !
+
+Choisissez une région où voyager.
+Choisissez une durée de jeu (km à parcourir) entre 10 et 30km
+
+C’est par où ?
+Aide-toi de la carte pour voir par où passer, évite les grandes routes et les agglomérations, préfère les petits chemins et els sentiers pour rester plus discret.
+
+## 👣 Déplacements
+
+
+
 ## 👋 Rencontre
 - on te donne de l’eau, +1️pt ❤️ de survie
 - on te donne de la nourriture, +1pt de survie
