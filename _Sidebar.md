@@ -1,3 +1,3 @@
 # Vagabondage
 
-[Rechercher](/search?type=Wikis)
+[Rechercher](/Viglino/vagabondage/search?type=Wikis)
