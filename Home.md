@@ -1,6 +1,6 @@
 # 🎲 Vagabondage
 
-## 👨 Rencontre
+## 👋 Rencontre
 - on te donne de l’eau, +1️pt ❤️ de survie
 - on te donne de la nourriture, +1pt de survie
 - on te donne un objet utile pour la suite
