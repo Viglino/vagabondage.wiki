@@ -35,7 +35,7 @@ Tu peux aussi couper à travers champ à condition de ne pas traverser un cours 
 
 Tu ne pourras pas voyager de nuit (sauf si tu trouves une lampe torche) et tu devras te reposer pour récupérer des [points de survie](Capital-survie). 
 
-Dans de mauvaises conditions météorologiques les trajets deviennent plus difficiles et tu perdras plus de [points de survie](Capital-survie). 
+Dans de mauvaises conditions météorologiques, les trajets deviennent plus difficiles et tu perdras plus de [points de survie](Capital-survie). 
 
 ## 👋 Rencontres
 
