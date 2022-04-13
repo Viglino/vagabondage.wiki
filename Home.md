@@ -1,9 +1,11 @@
 # 🎲 Vagabondage
 
+<img src="../../blob/main/img/logo.png" align="left">
+! [](img/logo.png)
 Vagabondage est un jeu de rôle en solitaire que se joue en ligne sur les cartes et photographies aériennes de l'IGN.
 Entre survie et rencontres, vous incarnez un personnage en fuite dans la campagne française.
 
-*Ta seul chance de t'en sortir : savoir lire une carte !*
+*La seul chance de t'en sortir : savoir lire une carte !*
 
 ## 🗺️ Vous êtes ici !
 
