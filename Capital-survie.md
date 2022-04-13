@@ -1,4 +1,4 @@
-Le jeu démarre avec un capital de survie de 6 points.
+Le jeu démarre avec un capital de survie de 6 points ❤️.
 
 Les points se répartissent en : 
 - 1 point de déshydratation 
