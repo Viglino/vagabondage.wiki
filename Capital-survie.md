@@ -7,12 +7,12 @@ Les points se répartissent en :
 
 A chaque déplacement tu perds des point : 1 point tous les 2 km, voir 2 points si les conditions météo sont mauvaises. Tu perds les points de de déshydratation et de sustentation en premier. 
  
-Tu peux regagner un point de déshydratation en buvant. Tu trouveras de l'eau sur le chemin, à une source ou un puits, à moins qu'on t'en offre lors d'une rencontre. Tu en trouveras également dans les campings, sur une aire de repos et parfois un parking.   
+🚰 Tu peux regagner un point de déshydratation en buvant. Tu trouveras de l'eau sur le chemin, à une source ou un puits, à moins qu'on t'en offre lors d'une rencontre. Tu en trouveras également dans les campings, sur une aire de repos et parfois un parking.   
 Si tu trouves une bouteille tu pourras emmener de l'eau avec toi pour la boire le long du chemin. 
 
-Tu peux regagner un point de sustentation en mangeant. Tu trouveras de la nourriture le long du chemin : des fruits dans un verger ou du raisin sur une vigne. A moins que tu aies la chance de trouver des restes dans une poubelle lors de tes pérégrinations. 
+🍎 Tu peux regagner un point de sustentation en mangeant. Tu trouveras de la nourriture le long du chemin : des fruits dans un verger ou du raisin sur une vigne. A moins que tu aies la chance de trouver des restes dans une poubelle lors de tes pérégrinations. 
 
-Pour gagner des points de fatigue, tu devras te reposer. Choisi un lieu à l'écart, une grange, un local technique ou même une grotte. Tu regagnes un point toutes les heures. Toutes les 2 heures si les conditions météorologiques sont mauvaises et que tu n'es pas abrité.  
+💤 Pour gagner des points de fatigue, tu devras te reposer. Choisi un lieu à l'écart, une grange, un local technique ou même une grotte. Tu regagnes un point toutes les heures. Toutes les 2 heures si les conditions météorologiques sont mauvaises et que tu n'es pas abrité.  
 NB : tu peux regagner le dernier point de fatigue en mangeant ou en buvant.  
 
 Si tu n'as plus de points de survie (zéro points), tu tombes d'inanition : il te faut d'urgence te reposer ou manger quelque chose. Boire ou manger quelque chose te fera regagner un point de fatigue. Sinon, tu vas perdre un point supplémentaire toutes les heures si tu ne fais rien.  
