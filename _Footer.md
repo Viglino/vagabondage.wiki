@@ -1,1 +1,1 @@
-*<p align="center">Ta seul chance de t'en sortir : savoir lire une carte !</p>*
+*<p align="center">La seul chance de t'en sortir : savoir lire une carte !</p>*
