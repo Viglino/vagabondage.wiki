@@ -38,7 +38,7 @@ Tu peux aussi couper à travers champ à condition de ne pas traverser un cours 
 
 Pour cela maintient la touche Ctrl enfoncée lorsque tu déplaces ta position jusqu'à une autre route.  
 NB : tu ne peux pas traverser une rivière, un ravin ou une zone habitée sauf si quelqu'un t'a indiqué un raccourci.
-Tu es limité à une distance de 100m, à moins que tu sois passé au préalable par un point de vue ou une table d'orientation, ce qui te permettra de franchir jusqu'à 500 m.
+Tu es limité à une distance de 100m, à moins que tu ne sois passé au préalable par un point de vue ou une table d'orientation, ce qui te permettra de franchir jusqu'à 500 m.
 
 ## ⛅ Gestion du temps et météo 
 
