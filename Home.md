@@ -26,10 +26,17 @@ Mais fait attention à ne pas te faire prendre.
 
 ## 👣 Déplacements
 
+### le long des routes et chemins
+
 Clique sur ta position sur la photo aérienne et déplace la souris jusqu'à l'endroit où tu veux te rendre, le trajet s'affiche sur le terrain.
-Relâche le bouton pour tu déplacer jusqu'à cet endroit.
+Relâche le bouton pour te déplacer jusqu'à cet endroit.
+
+### couper à travers champs 
 
 Tu peux aussi couper à travers champ à condition de ne pas traverser un cours d'eau ou un ravin trop pentu, sauf si on t'a indiqué un raccourcis lors d'une rencontre.
+
+Pour cela maintient la touche Ctrl enfoncée lorsque tu déplaces ta position jusqu'à une autre route.  
+NB : tu ne peux pas traverser une rivière, un ravin ou une zone habitée sauf si quelqu'un t'a indiqué un raccourci ou si tu es passé par un point de vue ou une table d'orientation. Tu es aussi limité à un maximum de 500 m.
 
 ## ⛅ Gestion du temps et météo 
 
