@@ -21,7 +21,7 @@ Ces données sont disponibles sous licence ouverte.
 ## Calcul d'itinéraire 
 ![](https://www.geoportail.gouv.fr/admin/wp-content/uploads/vignette_itin%C3%A9raire_gpp4.jpg)
 
-Le jeu utilise le service de calcul d’itinéraires de la plateforme Géoportail pour obtenir l'itinéraire du joueur entre deux points enoirs mode piéton.
+Le jeu utilise le service de calcul d’itinéraires de la plateforme Géoportail pour obtenir l'itinéraire du joueur entre deux points en mode piéton.
 
 Les données de référence utilisées au sein du service de calcul d’itinéraires du Géoportail proviennent du réseau routier et des tables de non communications de la base de données IGN BD TOPO®.
 
