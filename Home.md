@@ -25,7 +25,7 @@ En chemin tu feras des rencontres ou découvertes qui t'aideront (ou pas) dans t
 Tu pourras trouver de l'eau ou de la nourriture pour gagner des points de survie à moins qu'on t'aide en t'indiquant un raccourcis.    
 Mais fait attention à ne pas te faire prendre.
 
-## 👣 Déplacements
+## 🥾 Déplacements
 
 ### le long des routes et chemins
 
