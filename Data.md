@@ -1,12 +1,27 @@
-<img src="https://geoservices.ign.fr/themes/custom/ignpro/logo.svg" width=200 align="center"/>  
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Logo-licence-ouverte2.svg" height=80 align="left" />
+<img src="https://geoservices.ign.fr/themes/custom/ignpro/logo.svg" width=200 align="center"/>
 
 Le jeux utilise les [Géservices de l'IGN](https://geoservices.ign.fr/) pour l'affichage des cartes et des photos aériennes ainsi que pour les calculs d'itinéraires et la recherche des informations autour de la position du joueur.  
-Ces données sont disponibles sous licence ouverte.
 
+## Carte IGN au 1/25 000
 Le jeu intègre des données SCAN 25® (cartes et les services en lignes associés) diffusées selon des conditions de licences consultables [sur le site IGN](https://geoservices.ign.fr/cgu-licences#licence), pour lesquels, l’IGN détient les droits de propriété intellectuelle.  
 L'utilisation de ces Données Scan et/ou Géoservices IGN est strictement limitée à l’Usage Privé du joueur.
 La reproduction pour diffusion à des tiers ou la commercialisation des sorties graphiques est interdite, sous quelque forme ou par quelque procédé que ce soit.  
 © IGN – 2022
+
+## Données BD TOPO®
+![](https://geoservices.ign.fr/sites/default/files/2021-05/bdtopo_Visuel.png)
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Logo-licence-ouverte2.svg" height=80 align="left" />
+
+Les informations utilisées dans le jeu pour la localisation du joueur et la description du paysage sont fournies par les données issues de la BD TOPO® de l'IGN.
+
+La [BD TOPO®](https://geoservices.ign.fr/documentation/donnees/vecteur/bdtopo) est une description vectorielle 3D (structurée en objets) des éléments du territoire et de ses infrastructures, de précision métrique, exploitable à des échelles allant du 1 : 2 000 au 1 : 50 000.  
+Ces données sont disponibles sous licence ouverte.
+
+## Calcul d'itinéraire 
+![](https://www.geoportail.gouv.fr/admin/wp-content/uploads/vignette_itin%C3%A9raire_gpp4.jpg)
+
+Le jeu utilise le service de calcul d’itinéraires de la plateforme Géoportail pour obtenir l'itinéraire du joueur entre deux points enoirs mode piéton.
+
+Les données de référence utilisées au sein du service de calcul d’itinéraires du Géoportail proviennent du réseau routier et des tables de non communications de la base de données IGN BD TOPO®.
 
