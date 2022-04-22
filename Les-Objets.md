@@ -5,7 +5,7 @@
 🔪 couteau    
 🔧 outil permet de forcer une serrure
 
-## 🛠🥫 nourriture et boissons
+## 🥫 nourriture et boissons
 
 🧃
 🍪
