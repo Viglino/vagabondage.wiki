@@ -1,6 +1,5 @@
-# 🎲 Vagabondage
+# <img src="https://github.com/Viglino/vagabondage/raw/main/src/img/dice.png" align="left"/> Vagabondage
 
-<img src="https://github.com/viglino/vagabondage/blob/main/src/img/logo.png" align="left" width="80">
 
 Vagabondage est un jeu de rôle en solitaire que se joue en ligne sur les [cartes et photographies aériennes de l'IGN](Data).
 Entre survie et rencontres, vous incarnez un personnage en fuite dans la campagne française.
@@ -8,6 +7,8 @@ Entre survie et rencontres, vous incarnez un personnage en fuite dans la campagn
 *La seul chance de t'en sortir : savoir lire une carte !*
 
 ## 🗺️ Vous êtes ici !
+
+<img src="https://github.com/viglino/vagabondage/blob/main/src/img/logo.png" align="left" width="80" />
 
 Tu incarnes un personnage en fuite perdu dans la campagne française et qui doit rejoindre un point de rencontre sans se faire prendre en empruntant les petites routes et les chemins pour y arriver.
 
@@ -27,12 +28,12 @@ Mais fait attention à ne pas te faire prendre.
 
 ## 🥾 Déplacements
 
-### le long des routes et chemins
+### 🚶 le long des routes et chemins
 
 Clique sur ta position sur la photo aérienne et déplace la souris jusqu'à l'endroit où tu veux te rendre, le trajet s'affiche sur le terrain.
 Relâche le bouton pour te déplacer jusqu'à cet endroit.
 
-### couper à travers champs 
+### 🌻 couper à travers champs 
 
 Tu peux aussi couper à travers champ à condition de ne pas traverser un cours d'eau ou un ravin trop pentu, sauf si on t'a indiqué un raccourcis lors d'une rencontre.
 
