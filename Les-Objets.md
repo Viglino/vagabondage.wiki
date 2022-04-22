@@ -19,7 +19,7 @@
 🍎🍈🍐🍑🍅 cueillette dans un verger +1pt (suivant la saison)  
 🍇 cueillette dans une vigne +1pt (suivant la saison)
 
-## Équipement 
+## équipement 
 
 🥾 chaussures de marche : -1pt/3km  
 🧥 doudoune : compense le malus météo froide        
@@ -36,5 +36,5 @@
 🚰 un point d'eau (source, robinet) +1pt    
 🌕 un paysan vous parle de la pleine lune : vous pouvez voyager 2 heures de nuit.    
 🚣 un paysan vous pare d'une barque : permet de couper à travers champs en traversant une rivière  
-💤 lieu de repos : +1pt
+💤 lieu de repos : +1pt  
 🐕 rencontre avec un chien (fuir en courant) : -1pt
