@@ -27,7 +27,8 @@ Les données de référence utilisées au sein du service de calcul d’itinéra
 
 ## Adresses et communes
 
-Pour se repérer le jeu utilisé l'[API-Géo de la DINUM](https://api.gouv.fr/les-api/api-geo), les [données utilisées](https://github.com/etalab/api-geo#donn%C3%A9es-sources) sont sous licences Open Data.
+Pour se repérer le jeu utilisé l'[API-Géo de la DINUM](https://api.gouv.fr/les-api/api-geo).  
+Les [données utilisées](https://github.com/etalab/api-geo#donn%C3%A9es-sources) sont sous licences Open Data.
 
 ## Paysage
 
