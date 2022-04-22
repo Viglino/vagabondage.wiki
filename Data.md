@@ -25,6 +25,10 @@ Le jeu utilise le [service de calcul d’itinéraires](https://geoservices.ign.f
 
 Les données de référence utilisées au sein du service de calcul d’itinéraires du Géoportail proviennent du réseau routier et des tables de non communications de la base de données IGN BD TOPO®.
 
+## Adresses et communes
+
+Pour se repérer le jeu utilisé l'[API-Géo de la DINUM](https://api.gouv.fr/les-api/api-geo), les [données utilisées](https://github.com/etalab/api-geo#donn%C3%A9es-sources) sont sous licences Open Data.
+
 ## Paysage
 
 La description du paysage dans le jeu provient de la base CORINE Land Cover (CLC), un inventaire biophysique de l’occupation des sols et de son évolution selon une nomenclature en 44 postes. Le producteur pour la France est le Service de la donnée et des études statistiques du ministère chargé de l’écologie, avec depuis 2018, l'Institut national de l'information géographique et forestière (IGN).  
