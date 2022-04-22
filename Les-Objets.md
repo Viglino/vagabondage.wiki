@@ -1,11 +1,11 @@
-## les objets
+## 🛠️ les objets
 
 🔦 lampe torche : permet de marcher 2h de nuit    
 🔑 trouve une clé pour entrer dans une maison vide    
 🔪 couteau    
 🔧 outil permet de forcer une serrure
 
-## nourriture et boissons
+## 🛠🥫 nourriture et boissons
 
 🧃
 🍪
@@ -19,7 +19,7 @@
 🍎🍈🍐🍑🍅 cueillette dans un verger +1pt (suivant la saison)  
 🍇 cueillette dans une vigne +1pt (suivant la saison)
 
-## équipement 
+## 🧥 équipement 
 
 🥾 chaussures de marche : -1pt/3km  
 🧥 doudoune : compense le malus météo froide        
@@ -31,7 +31,7 @@
    
 ⚕️ kit de survie / médicament : +1pt
 
-## rencontres
+## 👋 rencontres
 
 🚰 un point d'eau (source, robinet) +1pt    
 🌕 un paysan vous parle de la pleine lune : vous pouvez voyager 2 heures de nuit.    
