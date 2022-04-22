@@ -18,7 +18,7 @@ Les informations utilisées dans le jeu pour la localisation du joueur et la des
 La [BD TOPO®](https://geoservices.ign.fr/documentation/donnees/vecteur/bdtopo) est une description vectorielle 3D (structurée en objets) des éléments du territoire et de ses infrastructures, de précision métrique, exploitable à des échelles allant du 1 : 2 000 au 1 : 50 000.  
 Ces données sont disponibles sous licence ouverte.
 
-## 💼 Calcul d'itinéraire 
+## 👉 Calcul d'itinéraire 
 ![](https://www.geoportail.gouv.fr/admin/wp-content/uploads/vignette_itin%C3%A9raire_gpp4.jpg)
 
 Le jeu utilise le [service de calcul d’itinéraires](https://geoservices.ign.fr/documentation/services/api-et-services-ogc/itineraires) de la plateforme Géoportail pour obtenir l'itinéraire du joueur entre deux points en mode piéton.
