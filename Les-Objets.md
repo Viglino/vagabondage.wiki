@@ -21,13 +21,13 @@
 
 ## Équipement 
 
-🥾 chaussures de marche : -1pt/3km
+🥾 chaussures de marche : -1pt/3km  
 🧥 doudoune : compense le malus météo froide        
 🧣 écharpe : compense le malus météo froide    
 ☂️ parapluie : compense le malus météo pluie  
 🧢 casquette : évite d'être reconnu    
 🦺 veste de survie permet de couper à travers champ / traverser une autoroute    
-Briquet pour faire du feu
+🔥 Briquet pour faire du feu
    
 ⚕️ kit de survie / médicament : +1pt
 
