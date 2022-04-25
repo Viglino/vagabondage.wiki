@@ -16,7 +16,7 @@ La reproduction pour diffusion à des tiers ou la commercialisation des sorties 
 Les informations utilisées dans le jeu pour la localisation du joueur et la description du paysage sont fournies par les données issues de la BD TOPO® de l'IGN.
 
 La [BD TOPO®](https://geoservices.ign.fr/documentation/donnees/vecteur/bdtopo) est une description vectorielle 3D (structurée en objets) des éléments du territoire et de ses infrastructures, de précision métrique, exploitable à des échelles allant du 1 : 2 000 au 1 : 50 000.  
-Ces données sont disponibles sous licence ouverte.
+Ces données sont disponibles sous [licence ouverte](https://www.etalab.gouv.fr/licence-ouverte-open-licence/).
 
 ## 👉 Calcul d'itinéraire 
 ![](https://www.geoportail.gouv.fr/admin/wp-content/uploads/vignette_itin%C3%A9raire_gpp4.jpg)
@@ -33,4 +33,4 @@ Les [données utilisées](https://github.com/etalab/api-geo#donn%C3%A9es-sources
 ## 🖼️ Paysage
 
 La description du paysage dans le jeu provient de la base CORINE Land Cover (CLC), un inventaire biophysique de l’occupation des sols et de son évolution selon une nomenclature en 44 postes. Le producteur pour la France est le Service de la donnée et des études statistiques du ministère chargé de l’écologie, avec depuis 2018, l'Institut national de l'information géographique et forestière (IGN).  
-Ces données sont disponibles sous licence ouverte.
+Ces données sont disponibles sous [licence ouverte](https://www.etalab.gouv.fr/licence-ouverte-open-licence/).
