@@ -31,7 +31,7 @@ Mais fait attention à ne pas te faire prendre.
 
 ### 🚶 le long des routes et chemins
 
-Clique sur ta position sur la photo aérienne et déplace la souris jusqu'à l'endroit où tu veux te rendre, le trajet s'affiche sur le terrain.
+Clique sur ta position sur la photo aérienne et déplace le point jusqu'à l'endroit où tu veux te rendre, le trajet s'affiche sur le terrain.
 Relâche le bouton pour te déplacer jusqu'à cet endroit.
 
 ### 🌻 couper à travers champs 
