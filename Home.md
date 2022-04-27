@@ -1,6 +1,6 @@
 ![](https://viglino.github.io/vagabondage/img/banner.jpg)
 
-# <img src="https://viglino.github.io/vagabondage/img/dice.png" align="left"/> Vagabondage
+# <img src="https://viglino.github.io/vagabondage/img/dices.png" align="left"/> Vagabondage
 
 Vagabondage est un jeu de rôle en solitaire qui se joue en ligne sur les [cartes et photographies aériennes de l'IGN](Data).
 Entre survie et rencontres, vous incarnez un personnage en fuite dans la campagne française.
