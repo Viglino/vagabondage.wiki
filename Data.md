@@ -19,7 +19,8 @@ La [BD TOPO®](https://geoservices.ign.fr/documentation/donnees/vecteur/bdtopo) 
 Ces données sont disponibles sous [licence ouverte](https://www.etalab.gouv.fr/licence-ouverte-open-licence/).
 
 ## 👉 Calcul d'itinéraire 
-![](https://www.geoportail.gouv.fr/admin/wp-content/uploads/vignette_itin%C3%A9raire_gpp4.jpg)
+
+![](https://viglino.github.io/vagabondage/img/routing.jpg)
 
 Le jeu utilise le [service de calcul d’itinéraires](https://geoservices.ign.fr/documentation/services/api-et-services-ogc/itineraires) de la plateforme Géoportail pour obtenir l'itinéraire du joueur entre deux points en mode piéton.
 
@@ -31,6 +32,8 @@ Pour se repérer le jeu utilisé l'[API-Géo de la DINUM](https://api.gouv.fr/le
 Les [données utilisées](https://api.gouv.fr/les-api/api-geo) sont sous licences Open Data.
 
 ## 🖼️ Paysage
+
+![](https://viglino.github.io/vagabondage/img/clc.jpg)
 
 La description du paysage dans le jeu provient de la base CORINE Land Cover (CLC), un inventaire biophysique de l’occupation des sols et de son évolution selon une nomenclature en 44 postes. Le producteur pour la France est le Service de la donnée et des études statistiques du ministère chargé de l’écologie, avec depuis 2018, l'Institut national de l'information géographique et forestière (IGN).  
 Ces données sont disponibles sous [licence ouverte](https://www.etalab.gouv.fr/licence-ouverte-open-licence/).
