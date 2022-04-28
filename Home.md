@@ -7,9 +7,7 @@ Entre survie et rencontres, vous incarnez un personnage en fuite dans la campagn
 
 *La seul chance de t'en sortir : savoir lire une carte !*
 
-## 🗺️ Vous êtes ici !
-
-<img src="https://github.com/viglino/vagabondage/blob/main/src/img/logo.png" align="left" width="80" />
+## <img src="https://viglino.github.io/vagabondage/img/map-dice.png" align="left" /> Vous êtes ici !
 
 Tu incarnes un personnage en fuite perdu dans la campagne française et qui doit rejoindre un point de rencontre sans se faire prendre en empruntant les petites routes et les chemins pour y arriver.
 
@@ -18,7 +16,7 @@ Choisis une durée de jeu (km à parcourir) entre 10 et 30 km.
 
 L'histoire commence avec un [capital de survie de 6 points](Capital-survie). Au fur et à mesure de tes pérégrinations tu pourras perdre ou gagner des points de survie pour terminer ta mission.
 
-## 🧭 C’est par où ?
+## <img src="https://viglino.github.io/vagabondage/img/compass-dice.png" align="left" /> C’est par où ?
 
 A tout moment tu peux accéder à la carte pour voir par où passer. Evite les grandes routes et les agglomérations, préfère les petits chemins et les sentiers pour rester plus discret.
 
