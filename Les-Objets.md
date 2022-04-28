@@ -1,11 +1,11 @@
-## 🛠️ les objets
+## <img src="https://viglino.github.io/vagabondage/img/object.png" align="left" /> les objets
 
 🔦 lampe torche : permet de marcher 2h de nuit    
 🔑 trouve une clé pour entrer dans une maison vide    
 🔪 couteau    
 🔧 outil permet de forcer une serrure
 
-## 🥫 nourriture et boissons
+## <img src="https://viglino.github.io/vagabondage/img/food.png" align="left" /> nourriture et boissons
 
 🧃
 🍪
@@ -19,7 +19,7 @@
 🍎🍈🍐🍑🍅 cueillette dans un verger +1pt (suivant la saison)  
 🍇 cueillette dans une vigne +1pt (suivant la saison)
 
-## 🧥 équipement 
+## <img src="https://viglino.github.io/vagabondage/img/jacket.png" align="left" /> équipement 
 
 🥾 chaussures de marche : -1pt/3km  
 🧥 doudoune : compense le malus météo froide        
@@ -31,7 +31,7 @@
    
 ⚕️ kit de survie / médicament : +1pt
 
-## 👋 rencontres
+## <img src="https://viglino.github.io/vagabondage/img/encounter.png" align="left" /> rencontres
 
 🚰 un point d'eau (source, robinet) +1pt    
 🌕 un paysan vous parle de la pleine lune : vous pouvez voyager 2 heures de nuit.    
