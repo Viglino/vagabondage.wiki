@@ -5,7 +5,7 @@ Les points se répartissent en :
 - 1 point de sustentation 
 - 4 points de fatigue
 
-A chaque déplacement tu perds des point : 1 point tous les 2 km, voir 2 points si les conditions météo sont mauvaises. Tu perds les points de de déshydratation et de sustentation en premier. 
+A chaque déplacement tu perds des point : 1 point tous les 2 km, voir 2 points si les conditions météo sont mauvaises. Tu perds les points de déshydratation et de sustentation en premier. 
  
 ## <img src="https://viglino.github.io/vagabondage/img/watter.png" align="left" /> déshydratation
 Tu peux regagner un point de **déshydratation** en buvant. Tu trouveras de l'eau sur le chemin, à une source ou un puits, à moins qu'on t'en offre lors d'une rencontre. Tu en trouveras également dans les campings, sur une aire de repos et parfois un parking.   
