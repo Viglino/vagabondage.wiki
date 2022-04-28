@@ -1,11 +1,15 @@
 ## <img src="https://viglino.github.io/vagabondage/img/object.png" align="left" /> les objets
 
+Sur le chemin, tu trouveras des objets
+
 🔦 lampe torche : permet de marcher 2h de nuit    
 🔑 trouve une clé pour entrer dans une maison vide    
 🔪 couteau    
 🔧 outil permet de forcer une serrure
 
 ## <img src="https://viglino.github.io/vagabondage/img/food.png" align="left" /> nourriture et boissons
+
+Recherche de quoi te ravitailler sur le chemin...
 
 🧃
 🍪
@@ -21,6 +25,8 @@
 
 ## <img src="https://viglino.github.io/vagabondage/img/jacket.png" align="left" /> équipement 
 
+Pour t'aider dans ta quête, tu trouveras des équipements.
+
 🥾 chaussures de marche : -1pt/3km  
 🧥 doudoune : compense le malus météo froide        
 🧣 écharpe : compense le malus météo froide    
@@ -32,6 +38,8 @@
 ⚕️ kit de survie / médicament : +1pt
 
 ## <img src="https://viglino.github.io/vagabondage/img/encounter.png" align="left" /> rencontres
+
+Au fil de tes pérégrinations, tu effectueras des rencontres.
 
 🚰 un point d'eau (source, robinet) +1pt    
 🌕 un paysan vous parle de la pleine lune : vous pouvez voyager 2 heures de nuit.    
