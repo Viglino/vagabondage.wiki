@@ -27,7 +27,7 @@ En chemin tu feras des rencontres ou découvertes qui t'aideront (ou pas) dans t
 Tu pourras trouver de l'eau ou de la nourriture pour gagner des points de survie à moins qu'on t'aide en t'indiquant un raccourcis.    
 Mais fait attention à ne pas te faire prendre.
 
-## 🥾 Déplacements
+## <img src="https://viglino.github.io/vagabondage/img/walking.png" align="left" /> Déplacements
 
 ### 🚶 le long des routes et chemins
 
@@ -48,7 +48,7 @@ Tu ne pourras pas voyager de nuit (sauf si tu trouves une lampe torche) et tu de
 
 Dans de mauvaises conditions météorologiques, les trajets deviennent plus difficiles et tu perdras plus de [points de survie](Capital-survie). 
 
-## 👋 Rencontres
+## <img src="https://viglino.github.io/vagabondage/img/encounter.png" align="left" /> Rencontres
 
 Lorsque tu t'approche d’un habitat ou d’une route, tu fais une rencontre (ou une découverte).
 
