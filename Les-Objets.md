@@ -1,6 +1,6 @@
 ## <img src="https://viglino.github.io/vagabondage/img/object.png" align="left" /> les objets
 
-Sur le chemin, tu trouveras des objets
+Sur le chemin, tu trouveras des objets qui te seront utiles.
 
 🔦 lampe torche : permet de marcher 2h de nuit    
 🔑 trouve une clé pour entrer dans une maison vide    
