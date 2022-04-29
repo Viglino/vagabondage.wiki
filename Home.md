@@ -7,7 +7,7 @@ Entre survie et rencontres, vous incarnez un personnage en fuite dans la campagn
 
 *La seul chance de t'en sortir : savoir lire une carte !*
 
-## <img src="https://viglino.github.io/vagabondage/img/map-dice.png" align="left" /> Vous êtes ici !
+## <img src="https://viglino.github.io/vagabondage/img/dice.png" align="left" /> Vous êtes ici !
 
 Tu incarnes un personnage en fuite perdu dans la campagne française et qui doit rejoindre un point de rencontre sans se faire prendre en empruntant les petites routes et les chemins pour y arriver.
 
