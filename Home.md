@@ -31,7 +31,7 @@ Mais fait attention à ne pas te faire prendre.
 
 Clique sur ta position sur la photo aérienne et déplace le point jusqu'à l'endroit où tu veux te rendre, le trajet s'affiche sur le terrain.
 Relâche le bouton pour te déplacer jusqu'à cet endroit.  
-Si tu prends trop de "grandes" routes tu risques de te faire attrapé par tes poursuivants. Uilise plutôt les petites routes, les chemins et les chantiers.
+Si tu prends trop de "grandes" routes tu risques de te faire attraper par tes poursuivants. Utilise plutôt les petites routes, les chemins et les sentiers.
 
 ### 🌻 couper à travers champs 
 
