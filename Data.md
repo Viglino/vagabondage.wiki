@@ -8,7 +8,7 @@ L'utilisation de ces Données Scan et/ou Géoservices IGN est strictement limit�
 La reproduction pour diffusion à des tiers ou la commercialisation des sorties graphiques est interdite, sous quelque forme ou par quelque procédé que ce soit.  
 © IGN – 2022
 
-## <img src="https://viglino.github.io/vagabondage/img/compass-dice.png" align="left" /> Données BD TOPO®
+## <img src="https://viglino.github.io/vagabondage/img/data-dice.png" align="left" /> Données BD TOPO®
 ![](https://geoservices.ign.fr/sites/default/files/2021-05/bdtopo_Visuel.png)
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/Logo-licence-ouverte2.svg" height=80 align="left" />
