@@ -35,7 +35,7 @@ Si tu prends trop de "grandes" routes tu risques de te faire attraper par tes po
 
 ### 🌻 couper à travers champs 
 
-Tu peux aussi couper à travers champ à condition de ne pas traverser un cours d'eau ou un ravin trop pentu, sauf si on t'a indiqué un raccourcis lors d'une rencontre.
+Tu peux aussi couper à travers champ à condition de ne pas traverser un cours d'eau, une voie de chemin de fer ou un ravin trop pentu, sauf si on t'a indiqué un raccourcis lors d'une rencontre.
 
 Pour cela maintient la touche Ctrl enfoncée lorsque tu déplaces ta position jusqu'à une autre route.  
 NB : tu ne peux pas traverser une rivière, un ravin ou une zone habitée sauf si quelqu'un t'a indiqué un raccourci.
