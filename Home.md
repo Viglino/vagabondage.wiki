@@ -20,7 +20,7 @@ L'histoire commence avec un [capital de survie de 6 points](Capital-survie). Au 
 
 A tout moment tu peux accéder à la carte pour voir par où passer. Evite les grandes routes et les agglomérations, préfère les petits chemins et les sentiers pour rester plus discret.
 
-Tu perdras 1 ou 2 points de survie tous les 2 kilomètres, en fonction des dénivelées et des conditions météorologiques.    
+Tu perdras 1 ou 2 points de survie tous les 2 kilomètres, en fonction des dénivelées et des conditions météorologiques (*à venir*).    
 En chemin tu feras des rencontres ou découvertes qui t'aideront (ou pas) dans ta quête...    
 Tu pourras trouver de l'eau ou de la nourriture pour gagner des points de survie à moins qu'on t'aide en t'indiquant un raccourcis.    
 Mais fait attention à ne pas te faire prendre.
