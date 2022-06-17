@@ -5,7 +5,7 @@
 Vagabondage est un jeu de rôle en solitaire qui se joue en ligne sur les [cartes et photographies aériennes de l'IGN](Data).
 Entre survie et rencontres, vous incarnez un personnage en fuite dans la campagne française.
 
-*La seul chance de t'en sortir : savoir lire une carte !*
+> *La seul chance de t'en sortir : savoir lire une carte !*
 
 ## <img src="https://viglino.github.io/vagabondage/img/dice.png" align="left" /> Vous êtes ici !
 
@@ -41,7 +41,7 @@ Pour cela maintient la touche Ctrl enfoncée lorsque tu déplaces ta position ju
 NB : tu ne peux pas traverser une rivière, un ravin ou une zone habitée sauf si quelqu'un t'a indiqué un raccourci.
 Tu es limité à une distance de 100m, à moins que tu ne sois passé au préalable par un point de vue ou une table d'orientation, ce qui te permettra de franchir jusqu'à 500 m.
 
-## ⛅ Gestion du temps et météo 
+## ⛅ Gestion du temps et météo *(à venir)*
 
 Tu ne pourras pas voyager de nuit (sauf si tu trouves une lampe torche) et tu devras te reposer pour récupérer des [points de survie](Capital-survie). 
 
