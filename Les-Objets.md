@@ -2,7 +2,7 @@
 
 Sur le chemin, tu trouveras des objets qui te seront utiles.
 
-🔦 lampe torche : permet de marcher 2h de nuit    
+🔦 lampe torche : permet de marcher 2h de nuit (*à venir*)    
 🔑 trouve une clé pour entrer dans une maison vide    
 🔪 couteau    
 🔧 outil permet de forcer une serrure
