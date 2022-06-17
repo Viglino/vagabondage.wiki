@@ -62,3 +62,7 @@ point de vue / table d'orientation : tu trouve une information, tu peux l'utilis
 refuge, gite, abris, grotte, hangar, chapelle : tu trouve un lieu pour te reposer : +1pt de survie par heure de repos  
 camping : tu trouve à manger, à boire, un lieu de repos : +1pt de survie  
 serre, vigne, verger : tu trouve à manger (suivant la saison) +1pt de survie  
+
+## <img src="https://viglino.github.io/vagabondage/img/fail.png" align="left" /> Danger
+
+En empruntant les "grandes" routes tu prends le risque d'être intercepté, alors choisi plutôt les petits chemins de traverse pour gagner le lieu de rendez-vous !
