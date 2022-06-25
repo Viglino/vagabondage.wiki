@@ -52,15 +52,15 @@ Dans de mauvaises conditions météorologiques, les trajets deviennent plus diff
 Lorsque tu t'approche d’un habitat ou d’une route, tu fais une rencontre (ou une découverte).
 
 ❤️ on te donne de l’eau, +1️pt de survie    
-Point d'eau, puit, fontaine, lavoir ou source : tu trouve de l’eau, +1️pt de survie
+Point d'eau, puit, fontaine, lavoir ou source : tu trouve de l’eau, +1️pt de survie  
 ❤️ on te donne de la nourriture, +1pt de survie    
 🔦 on te donne un [objet](Les-Objets) utile pour la suite    
 💬 on te donne une information, un conseil sur le chemin à suivre, tu peux l'utiliser pour "couper à travers champ"    
 ❤️ on te propose un endroit pour te reposer, +1pt de survie    
 🖤 tu croises de près l’autorité, la police ou ceux qui ter recherche, -1pt de survie  
 point de vue / table d'orientation : tu trouve une information, tu peux l'utiliser pour ["couper à travers champ"](#-couper-%C3%A0-travers-champs)  
-refuge, gite, abris, grotte, hangar, chapelle : tu trouve un lieu pour te reposer : +1pt de survie par heure de repos  
-camping : tu trouve à manger, à boire, un lieu de repos : +1pt de survie  
+refuge, gite, abris, grotte, hangar, chapelle : tu trouves un lieu pour te reposer : +1pt de survie par heure de repos  
+camping : tu trouves à manger, à boire, un lieu de repos : +1pt de survie  
 serre, vigne, verger : tu trouve à manger (suivant la saison) +1pt de survie  
 
 ## <img src="https://viglino.github.io/vagabondage/img/fail.png" align="left" /> Danger
