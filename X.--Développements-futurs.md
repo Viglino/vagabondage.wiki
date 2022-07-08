@@ -1,3 +1,3 @@
-* Fantasy edition : idem mais à la recherche d'une porte pour retourner chez lui et des fées, des nayades et des korrigans. 
+* Fantasy edition : idem mais dans une dimension parallèle avec l'aide des fées, des naïades, ondines et des korrigans. 
 * Gestion de la météo
 * Gestion du temps  (heure, nuits,...)
