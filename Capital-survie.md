@@ -20,6 +20,6 @@ Pour gagner des points de **fatigue**, tu devras te reposer. Choisi un lieu à l
 NB : tu peux regagner le dernier point de fatigue en mangeant ou en buvant ([règle d'inanition](#-inanition)).  
 
 ## <img src="https://viglino.github.io/vagabondage/img/fail.png" align="left" /> inanition
-Si tu n'as plus de points de survie (zéro point), tu tombes d'**inanition** : il te faut d'urgence te reposer ou manger quelque chose. Boire ou manger quelque chose te fera regagner un point de fatigue. Sinon, tu vas perdre un point supplémentaire toutes les heures si tu ne fais rien.  
+Si tu n'as plus de points de survie (zéro point), tu tombes d'**inanition** : il te faut d'urgence te reposer ou manger quelque chose. Boire ou manger quelque chose te fera regagner un point de fatigue. Sinon, tu vas perdre un point supplémentaire à chaque déplacement.  
 Si tu perds encore un point (-1 point de survie), tu dois boire ou manger quelque chose pour gagner un point supplémentaire. Sinon frappe à une maison et demande de l'aide  (en espérant qu'on ne te dénoncera pas).  
 Si tu tombes encore plus bas (-2 points de survie), tu agonises dans le fossé ! Seul un miracle peut encore te sauver...
