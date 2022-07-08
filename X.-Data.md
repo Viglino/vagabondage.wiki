@@ -3,8 +3,10 @@
 Le jeux utilise les [Géservices de l'IGN](https://geoservices.ign.fr/) pour l'affichage des cartes et des photos aériennes ainsi que pour les calculs d'itinéraires et la recherche des informations autour de la position du joueur.  
 
 ## <img src="https://viglino.github.io/vagabondage/img/map-dice.png" align="left" /> Carte IGN au 1/25 000
+![](https://geoservices.ign.fr/sites/default/files/2021-06/scan25_Visuel.png)
+
 Le jeu intègre des données [SCAN 25®](https://geoservices.ign.fr/documentation/donnees/cartes/scan25) (cartes et les services en lignes associés) diffusées selon des conditions de licences consultables [sur le site IGN](https://geoservices.ign.fr/cgu-licences#licence), pour lesquels, l’IGN détient les droits de propriété intellectuelle.  
-L'utilisation de ces Données Scan et/ou Géoservices IGN est strictement limitée à l’Usage Privé du joueur.
+L'utilisation de ces Données Scan et/ou Géoservices IGN est **strictement limitée à l’Usage Privé du joueur**.
 La reproduction pour diffusion à des tiers ou la commercialisation des sorties graphiques est interdite, sous quelque forme ou par quelque procédé que ce soit.  
 © IGN – 2022
 
