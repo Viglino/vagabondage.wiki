@@ -5,7 +5,7 @@ Les points se répartissent en :
 - 1 point de sustentation 
 - 4 points de fatigue
 
-A chaque déplacement tu perds des point : 1 point tous les 2 km, voir 2 points si les conditions météo (*à venir*) sont mauvaises. Tu perds les points de déshydratation et de sustentation en premier. 
+A chaque déplacement tu perds des point : 1 point tous les 2 km, voir 2 points si les conditions météo (*à venir*) sont mauvaises. Tu perds les points de déshydratation et de sustentation en premier.   
 Si tu as de bonnes chaussures tu ne perdra qu'1 point tous les 3 km.
  
 ## <img src="https://viglino.github.io/vagabondage/img/watter.png" align="left" /> déshydratation
