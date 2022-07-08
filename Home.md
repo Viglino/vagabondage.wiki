@@ -12,7 +12,7 @@ Entre survie et rencontres, vous incarnez un personnage en fuite dans la campagn
 Tu incarnes un personnage en fuite perdu dans la campagne française et qui doit rejoindre un point de rencontre sans se faire prendre en empruntant les petites routes et les chemins pour y arriver.
 
 Choisis une région où voyager.    
-Choisis une durée de jeu (km à parcourir) entre 10 et 30 km.
+Choisis une durée de jeu (km à parcourir) entre 10 et 40 km.
 
 L'histoire commence avec un [capital de survie de 6 points](Capital-survie). Au fur et à mesure de tes pérégrinations tu pourras perdre ou gagner des points de survie pour terminer ta mission. Aide toi de [la carte pour regagner des points de survie](La-carte).
 
