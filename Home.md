@@ -14,7 +14,7 @@ Tu incarnes un personnage en fuite perdu dans la campagne française et qui doit
 Choisis une région où voyager.    
 Choisis une durée de jeu (km à parcourir) entre 10 et 40 km.
 
-L'histoire commence avec un [capital de survie de 6 points](Capital-survie). Au fur et à mesure de tes pérégrinations tu pourras perdre ou gagner des points de survie pour terminer ta mission. Aide toi de [la carte pour regagner des points de survie](La-carte).
+L'histoire commence avec un [capital de survie de 6 points](Capital-survie). Au fur et à mesure de tes pérégrinations tu pourras perdre ou gagner des points de survie pour terminer ta mission. Aide-toi de [la carte pour regagner des points de survie](La-carte).
 
 ## <img src="https://viglino.github.io/vagabondage/img/compass-dice.png" align="left" /> C’est par où ?
 
