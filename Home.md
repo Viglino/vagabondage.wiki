@@ -49,19 +49,21 @@ Dans de mauvaises conditions météorologiques, les trajets deviennent plus diff
 
 ## <img src="https://viglino.github.io/vagabondage/img/encounter.png" align="left" /> Rencontres
 
-Lorsque tu t'approche d’un habitat ou d’une route, tu fais une rencontre (ou une découverte).
+Lorsque tu t'approche d’un point d'intérêt, tu peux faire une rencontre (ou une découverte).
+Ces rencontres vont te permettre de trouver à manger ou à boire.
+Tu pourras aussi trouver des [objets](Les-Objets) ou un passant pourra te donner une information, un conseil sur le chemin à suivre, tu peux l'utiliser pour ["couper à travers champ"](#-couper-%C3%A0-travers-champs).
 
-❤️ on te donne de l’eau, +1️pt de survie    
-Point d'eau, puit, fontaine, lavoir ou source : tu trouve de l’eau, +1️pt de survie  
-❤️ on te donne de la nourriture, +1pt de survie    
-🔦 on te donne un [objet](Les-Objets) utile pour la suite    
-💬 on te donne une information, un conseil sur le chemin à suivre, tu peux l'utiliser pour "couper à travers champ"    
-❤️ on te propose un endroit pour te reposer, +1pt de survie    
-🖤 tu croises de près l’autorité, la police ou ceux qui ter recherche, -1pt de survie  
-point de vue / table d'orientation : tu trouve une information, tu peux l'utiliser pour ["couper à travers champ"](#-couper-%C3%A0-travers-champs)  
-refuge, gite, abris, grotte, hangar, chapelle : tu trouves un lieu pour te reposer : +1pt de survie par 1/2 heure de repos  
-camping : tu trouves à manger, à boire, un lieu de repos : +1pt de survie  
-serre, vigne, verger : tu trouvez à manger (suivant la saison) +1pt de survie  
+Les lieux de rencontre sont visible sur la carte et tu peux les retrouver sur la légende de la carte.   
+Il s'agit entre autre :
+- des points d'eau, puits, fontaines, lavoirs ou sources : tu y trouvera de l’eau (+1️pt ❤️)
+- des parking, aire de repos, camping, cimetières tu pourra trouver de l'eau ou de la nourriture
+- près d'une serre, une vigne ou un verger tu trouvera à manger (+1️pt ❤️)
+- dans une grange ou un entrepôt tu pourra trouver une bouteille pour emporter de l'eau ou une bonne paire de chaussures qui t'aidera à marcher
+- sur un point de vue ou une table d'orientation, tu trouvera une information qui t'aidera à ["couper à travers champ"](#-couper-%C3%A0-travers-champs)
+- tu pourras te reposer dans un refuge, un gite, un abris, une grotte, ou une chapelle...
+- près d'une croix ou un calvaire tu trouveras certainement quelqu'un pour te donner une information, un conseil sur le chemin à suivre 💬 
+
+Mais attention, si tu croisses de près l’autorité, la police ou ceux qui ter recherche, tu perdras 1pt de survie 🖤  
 
 ## <img src="https://viglino.github.io/vagabondage/img/fail.png" align="left" /> Danger
 
