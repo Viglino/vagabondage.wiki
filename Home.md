@@ -56,13 +56,13 @@ Tu pourras aussi trouver des [objets](Les-Objets) ou un passant pourra te donner
 Les lieux de rencontre sont visible sur la carte et tu peux les retrouver sur la légende de la carte.
  
 Il s'agit entre autre :    
-![image](https://user-images.githubusercontent.com/7868217/189650486-5fd1ff48-e0f6-452d-b118-32c70d91d85b.png)
-![image](https://user-images.githubusercontent.com/7868217/189650757-7488bc83-721b-41ba-9198-726a095c707b.png)
-![image](https://user-images.githubusercontent.com/7868217/189650582-9a558b84-f129-48bb-aebe-cded7ee6e272.png)
 ![image](https://user-images.githubusercontent.com/7868217/189651350-4604f67c-07d1-4dbd-aace-69cc0933840b.png)
+![image](https://user-images.githubusercontent.com/7868217/189650757-7488bc83-721b-41ba-9198-726a095c707b.png)
+![image](https://user-images.githubusercontent.com/7868217/189652114-3c45a39b-bdbf-418e-8692-e424ee1d45ea.png)
+![image](https://user-images.githubusercontent.com/7868217/189650582-9a558b84-f129-48bb-aebe-cded7ee6e272.png)
+![image](https://user-images.githubusercontent.com/7868217/189650486-5fd1ff48-e0f6-452d-b118-32c70d91d85b.png)
 ![image](https://user-images.githubusercontent.com/7868217/189651542-ef329d97-1685-4da1-8aba-9a22ba4c41ed.png)
 ![image](https://user-images.githubusercontent.com/7868217/189651618-b58feeaf-ecc3-4684-b50c-1c18572859bf.png)
-![image](https://user-images.githubusercontent.com/7868217/189652114-3c45a39b-bdbf-418e-8692-e424ee1d45ea.png)
 
 - des points d'eau, puits, fontaines, lavoirs ou sources : tu y trouvera de l’eau (+1️pt ❤️)
 - des parking, aire de repos, camping, cimetières tu pourra trouver de l'eau ou de la nourriture
