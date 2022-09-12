@@ -60,8 +60,8 @@ Il s'agit entre autre :
 - des parking, aire de repos, camping, cimetières tu pourra trouver de l'eau ou de la nourriture
 - près d'une serre, une vigne ou un verger tu trouvera à manger (+1️pt ❤️)
 - dans une grange ou un entrepôt tu pourra trouver une bouteille pour emporter de l'eau ou une bonne paire de chaussures qui t'aidera à marcher
-- sur un point de vue ou une table d'orientation, tu trouvera une information qui t'aidera à ["couper à travers champ"](#-couper-%C3%A0-travers-champs)
-- tu pourras te reposer dans un refuge, un gite, un abris, une grotte, ou une chapelle...
+- sur un point de vue ou une table d'orientation, tu trouveras une information qui t'aidera à ["couper à travers champ"](#-couper-%C3%A0-travers-champs)
+- tu pourras te reposer dans un refuge, un gite, un abris, une grotte, ou une chapelle…
 - près d'une croix ou un calvaire tu trouveras certainement quelqu'un pour te donner une information, un conseil sur le chemin à suivre 💬 
 
 Mais attention, si tu croisses de près l’autorité, la police ou ceux qui ter recherche, tu perdras 1pt de survie 🖤  
