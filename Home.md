@@ -53,7 +53,8 @@ Lorsque tu t'approche d’un point d'intérêt, tu peux faire une rencontre (ou 
 Ces rencontres vont te permettre de trouver à manger ou à boire.
 Tu pourras aussi trouver des [objets](Les-Objets) ou un passant pourra te donner une information, un conseil sur le chemin à suivre, tu peux l'utiliser pour ["couper à travers champ"](#-couper-%C3%A0-travers-champs).
 
-Les lieux de rencontre sont visible sur la carte et tu peux les retrouver sur la légende de la carte.   
+Les lieux de rencontre sont visible sur la carte et tu peux les retrouver sur la légende de la carte.
+ 
 Il s'agit entre autre :
 - des points d'eau, puits, fontaines, lavoirs ou sources : tu y trouvera de l’eau (+1️pt ❤️)
 - des parking, aire de repos, camping, cimetières tu pourra trouver de l'eau ou de la nourriture
