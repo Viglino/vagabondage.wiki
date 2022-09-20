@@ -2,6 +2,7 @@
 
 Sur le chemin, tu trouveras des objets qui te seront utiles.
 
+🍼 tu trouve une bouteille vide (pratique pour emporter de l'eau)
 🔦 lampe torche : permet de marcher 2h de nuit (*à venir*)    
 🔑 trouve une clé pour entrer dans une maison vide (*à venir*)    
 🔪 couteau (*à venir*)    
