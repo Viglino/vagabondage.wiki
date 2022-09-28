@@ -24,6 +24,13 @@ Recherche de quoi te ravitailler sur le chemin...
 🍎🍈🍐🍑🍅 cueillette dans un verger +1pt (suivant la saison)  
 🍇 cueillette dans une vigne +1pt (suivant la saison)
 
+## <img src="https://viglino.github.io/vagabondage/img/compass-dice.png" align="left" /> Aide de jeu
+
+Les aides de jeu (boussoles 🧭) permettent d'afficher les points d'intérêt où tu pourras t'équiper sur la carte ou la photo. Il te permettent également de couper à travers champs sur de plus grandes distances.
+
+👁️‍🗨️ sur un point de vue ou une table d'orientation tu trouvera de quoi t'orienter   
+✝️ près d'une croix ou d'un calvaire un autochtone te donnera des indications.
+
 ## <img src="https://viglino.github.io/vagabondage/img/jacket.png" align="left" /> équipement 
 
 Pour t'aider dans ta quête, tu trouveras des équipements.
