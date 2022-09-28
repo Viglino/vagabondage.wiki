@@ -23,7 +23,7 @@ Choisis une durée de jeu (km à parcourir) entre 10 et 40 km.
 <br/>
 
 L'histoire commence avec un [capital de survie de 6 points](Capital-survie). Au fur et à mesure de tes pérégrinations tu pourras perdre ou gagner des points de survie pour terminer ta mission. Aide-toi de [la carte pour regagner des points de survie](La-carte).  
-<img src="https://viglino.github.io/vagabondage/img/compass.png" height=23 /> Les aide de jeu (boussoles) te permettront d'afficher les endroits intéressants (sinon tu devra les chercher sur la carte) et te seront utiles pour couper à travers champ. Tu pourras trouver de aides de jeu aux points de rencontre (près d'un calvaire) ou sur un point de vue.
+<img src="https://viglino.github.io/vagabondage/img/compass.png" height=23 /> Les aide de jeu (boussoles) te permettront d'afficher les points d'intérêt où tu pourras t'équiper (sinon tu devra les chercher sur la carte) et te seront utiles pour couper à travers champ. Tu pourras trouver de aides de jeu aux points de rencontre (près d'un calvaire) ou sur un point de vue.
 
 ## <img src="https://viglino.github.io/vagabondage/img/compass-dice.png" align="left" /> C’est par où ?
 
