@@ -11,10 +11,19 @@ Entre survie et rencontres, vous incarnez un personnage en fuite dans la campagn
 
 Tu incarnes un personnage en fuite perdu dans la campagne française et qui doit rejoindre un point de rencontre sans se faire prendre en empruntant les petites routes et les chemins pour y arriver.
 
-Choisis une région où voyager.    
+<img src="https://user-images.githubusercontent.com/7868217/192714388-a2391309-0570-486c-b3a2-091e710c6872.png" height=23 align="left" />
+Choisis une région où voyager.
+<br/>
+<img src="https://user-images.githubusercontent.com/7868217/192715255-8b7f2627-7f42-4346-b78e-dbb53ce7aa40.png" height=23 align="left" />
+Choisis un niveau de jeu (le nombre d'aides de jeu que tu aura au départ)
+<br/>
+<img src="https://user-images.githubusercontent.com/7868217/192715407-47a5ceb1-d9e2-4c35-bf7b-eae62b257eda.png" height=23 align="left" />
 Choisis une durée de jeu (km à parcourir) entre 10 et 40 km.
+<br/>
+<br/>
 
-L'histoire commence avec un [capital de survie de 6 points](Capital-survie). Au fur et à mesure de tes pérégrinations tu pourras perdre ou gagner des points de survie pour terminer ta mission. Aide-toi de [la carte pour regagner des points de survie](La-carte).
+L'histoire commence avec un [capital de survie de 6 points](Capital-survie). Au fur et à mesure de tes pérégrinations tu pourras perdre ou gagner des points de survie pour terminer ta mission. Aide-toi de [la carte pour regagner des points de survie](La-carte).  
+<img src="https://viglino.github.io/vagabondage/img/compass.png" height=23 /> Les aide de jeu (boussoles) te permettront d'afficher les endroits intéressants (sinon tu devra les chercher sur la carte) et te seront utiles pour couper à travers champ. Tu pourras trouver de aides de jeu aux points de rencontre (près d'un calvaire) ou sur un point de vue.
 
 ## <img src="https://viglino.github.io/vagabondage/img/compass-dice.png" align="left" /> C’est par où ?
 
