@@ -6,6 +6,8 @@ Vagabondage est un jeu de rôle en solitaire qui se joue en ligne sur les [carte
 Entre survie et rencontres, vous incarnez un personnage en fuite dans la campagne française.
 
 > *La seul chance de t'en sortir : savoir lire une carte !*
+> [🎲Jouer en ligne](https://viglino.github.io/vagabondage/)
+----
 
 ## <img src="https://viglino.github.io/vagabondage/img/dice.png" align="left" /> Vous êtes ici !
 
